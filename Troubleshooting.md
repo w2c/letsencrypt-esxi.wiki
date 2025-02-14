@@ -1,5 +1,15 @@
 # Potential Issues
 
+## Let's Encrypt error while issuing a certificate
+
+#### Problem
+
+- When running `/etc/init.d/w2c-letsencrypt-esxi start`, the Let's Encrypt output shows `Response: <urlopen error [Errno -3] Temporary failure in name resolution>`
+
+#### Resolution
+
+- Ensure that the domain name you want to acquire a certificate for, resolves to an Internet-reachable IP address
+
 ## No Let's Encrypt certificate after installation
 
 #### Problem
